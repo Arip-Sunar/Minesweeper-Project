@@ -1,6 +1,6 @@
 # Minesweeper
 
-A classic Minesweeper game built to demonstrate programming fundamentals, game logic, and user interaction. The objective is to reveal all safe cells while avoiding hidden mines.
+A classic Minesweeper game is a 2D-Game built to demonstrate programming fundamentals, game logic, and user interaction. The objective is to reveal all safe cells while avoiding hidden mines.
 
 ## Features
 
